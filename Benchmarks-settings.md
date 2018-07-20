@@ -1,1 +1,12 @@
-TODO
+* `nThreads`
+* `executionTaskDuration`
+* `executionTaskInterval`
+* `reporterInterval`
+* `csvReporterDirectory`
+* `taskName`
+* `durationUnit`
+* `rateUnit`
+* `numOfIterations`
+* `rampUpDuration`
+* `rampUpInterval`
+* `options`
